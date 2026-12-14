@@ -1,4 +1,4 @@
-# VLM_Decoder_Qwen3_VL
+# VLM_Dec_Qwen3_VL
 
 **Qwen3-VL 2B fine-tuned on synthetic VQA - tensor test and convergence (PAI-SG VLM/VLA Wave 1)**
 
